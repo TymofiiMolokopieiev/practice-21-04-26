@@ -1,15 +1,39 @@
-body{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    margin: 0;
+body {
+  font-family: "Roboto Condensed", sans-serif;
+  margin: 0;
 }
-.recept-header{
-    background-color: blue;
-    color: white;
-    text-align: center;
-    padding-top: 20px;
-    padding-bottom: 20px;
-    background-image: url(./assets/images/bg.jpg);
-    background-size: cover;
-    min-height: 512px;
-    background-position: center;
+.recept-header {
+  background-color: blue;
+  color: white;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 20px;
+  background-image: url(./assets/images/bg.jpg);
+  background-size: cover;
+  min-height: 283px;
+  background-position: center;
+}
+.eye,
+.heart {
+  background-image: url(./assets/icons/view-icon.png);
+  height: 20px;
+  display: inline-block;
+  width: 27px;
+}
+.heart {
+  background-position-y: -30px;
+  margin-left: 2em;
+}
+.main-title {
+  text-transform: uppercase;
+  font-size: 38px;
+}
+.big-size {
+  font-size: 1.7em;
+  font-weight: 300;
+}
+.wrapper{
+    width: 95%;
+    margin: auto;
+    max-width: 900px;
 }
